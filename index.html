@@ -1497,9 +1497,9 @@
 
   function loadSavedAssets() {
     const wilayah = document.getElementById("in_wilayah_kerja").value || "samarinda";
-    const savedKop = localStorage.getItem(`gbt_smd_asset_kop_${wilayah}`) || localStorage.getItem("gbt_smd_asset_kop");
-    const savedTtd = localStorage.getItem(`gbt_smd_asset_ttd_${wilayah}`) || localStorage.getItem("gbt_smd_asset_ttd");
-    const savedStempel = localStorage.getItem(`gbt_smd_asset_stempel_${wilayah}`) || localStorage.getItem("gbt_smd_asset_stempel");
+    const savedKop = localStorage.getItem(`gbt_smd_asset_kop_${wilayah}`);
+    const savedTtd = localStorage.getItem(`gbt_smd_asset_ttd_${wilayah}`);
+    const savedStempel = localStorage.getItem(`gbt_smd_asset_stempel_${wilayah}`);
 
     if (wilayah === "muara_jawa") {
       applyAsset("kop", savedKop || DEFAULT_MJ_KOP);
