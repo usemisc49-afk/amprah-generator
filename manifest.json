@@ -1,0 +1,9 @@
+{
+  "name": "Generator Surat Amprah Buruh — PT. GBT",
+  "short_name": "Amprah Buruh",
+  "description": "Generator Surat Permohonan Amprah Buruh PT. (PBM) Gawi Bamara Tharus (Offline PWA)",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#eef2f7",
+  "theme_color": "#1a4f8b"
+}
